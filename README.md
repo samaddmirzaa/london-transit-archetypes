@@ -1,6 +1,6 @@
 # London Transit Archetypes
 
-**[Explore the live app](https://samaddmirzaa-london-transit-archetypes-app-l8vnmv.streamlit.app/)**
+**[Explore the Live App](https://samaddmirzaa-london-transit-archetypes-app-l8vnmv.streamlit.app/)**
 
 The project takes a year of quarter-hourly passenger data and asks a simple question: if you ignore where stations are and look only at how people use them, what kinds of station does London actually have?
 
